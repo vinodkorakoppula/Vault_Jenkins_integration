@@ -269,7 +269,7 @@ spec:
                     sed -i 's#image:.*#image: ${IMAGE_NAME}:${IMAGE_TAG}#' deployment/05-bank-app.yml
 
                     git config user.name "${GIT_USERNAME}"
-                    git config user.email "vinod.k118888@gmail.com"
+                    git config user.email "vinodgoud.k118888@gmail.com"
 
                     git add deployment/05-bank-app.yml
 

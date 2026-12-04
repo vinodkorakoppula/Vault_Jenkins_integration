@@ -79,18 +79,17 @@ Output Format (json)
 ---
 # Step 4: Clone GitHub Repository
 
-Create your own GitHub repository, fork or clone this https://github.com/vinodk11/Vault_Jenkins_integration.git  repository to your locall, and push the project to your newly created repository.  
+Create your own GitHub repository, fork or clone this https://github.com/vinodkorakoppula/Vault_Jenkins_integration.git  repository to your locall, and push the project to your newly created repository.  
 
 ```bash
-git clone https://github.com/vinodk11/Vault_Jenkins_integration.git
+git clone https://github.com/vinodkorakoppula/Vault_Jenkins_integration.git
 
 cd repository
 ```
 Example:
 
 ```bash
-git clone https://github.com/vinodk11/Vault_Jenkins_integration.git
-
+git clone https://github.com/vinodkorakoppula/Vault_Jenkins_integration.git
 cd jenkins_server
 ```
 
@@ -139,12 +138,12 @@ backend "s3" {
   }
 ```  
 
-Push change to git hub 
+Push change to your git repo 
 
 ```bash
 git .
 git commit -m "added bucket  name in the provider.tf"
-git psuh
+git push
 ```
 
 Modify values as required.

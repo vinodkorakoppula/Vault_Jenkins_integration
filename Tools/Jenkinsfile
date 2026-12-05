@@ -18,7 +18,7 @@ pipeline {
                             contextName: 'jenkins-context',
                             credentialsId: 'kube-config',
                             namespace: 'jenkins',
-                            serverUrl: 'https://5FE55F6EAE2110C1DD49F8F421FAE4D5.gr7.us-east-1.eks.amazonaws.com'
+                            serverUrl: 'https://18DE6F9E6E8CB7CFCFDA3F2AEF57E6CB.gr7.us-east-1.eks.amazonaws.com'
                         ]
                     ]
                 ) {
@@ -39,7 +39,7 @@ pipeline {
                             contextName: 'jenkins-context',
                             credentialsId: 'kube-config',
                             namespace: 'jenkins',
-                            serverUrl: 'https://5FE55F6EAE2110C1DD49F8F421FAE4D5.gr7.us-east-1.eks.amazonaws.com'
+                            serverUrl: 'https://18DE6F9E6E8CB7CFCFDA3F2AEF57E6CB.gr7.us-east-1.eks.amazonaws.com'
                         ]
                     ]
                 ) {
@@ -60,7 +60,7 @@ pipeline {
                             contextName: 'jenkins-context',
                             credentialsId: 'kube-config',
                             namespace: 'vault',
-                            serverUrl: 'https://5FE55F6EAE2110C1DD49F8F421FAE4D5.gr7.us-east-1.eks.amazonaws.com'
+                            serverUrl: 'https://18DE6F9E6E8CB7CFCFDA3F2AEF57E6CB.gr7.us-east-1.eks.amazonaws.com'
                         ]
                     ]
                 ) {
@@ -91,7 +91,7 @@ pipeline {
                             contextName: 'jenkins-context',
                             credentialsId: 'kube-config',
                             namespace: 'jenkins',
-                            serverUrl: 'https://5FE55F6EAE2110C1DD49F8F421FAE4D5.gr7.us-east-1.eks.amazonaws.com'
+                            serverUrl: 'https://18DE6F9E6E8CB7CFCFDA3F2AEF57E6CB.gr7.us-east-1.eks.amazonaws.com'
                         ]
                     ]
                 ) {
@@ -112,7 +112,7 @@ pipeline {
                             contextName: 'jenkins-context',
                             credentialsId: 'kube-config',
                             namespace: 'jenkins',
-                            serverUrl: 'https://5FE55F6EAE2110C1DD49F8F421FAE4D5.gr7.us-east-1.eks.amazonaws.com'
+                            serverUrl: 'https://18DE6F9E6E8CB7CFCFDA3F2AEF57E6CB.gr7.us-east-1.eks.amazonaws.com'
                         ]
                     ]
                 ) {
@@ -134,7 +134,7 @@ pipeline {
                             contextName: 'jenkins-context',
                             credentialsId: 'kube-config',
                             namespace: 'jenkins',
-                            serverUrl: 'https://5FE55F6EAE2110C1DD49F8F421FAE4D5.gr7.us-east-1.eks.amazonaws.com'
+                            serverUrl: 'https://18DE6F9E6E8CB7CFCFDA3F2AEF57E6CB.gr7.us-east-1.eks.amazonaws.com'
                         ]
                     ]
                 ) {
